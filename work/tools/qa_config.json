@@ -87,6 +87,7 @@
     "move_desc": {
       "font": 0,
       "line_px": 120,
+      "soft_line_px": 114,
       "lines": 5,
       "desc": "move description panel (summary screen / move relearner / TM bag): measured on the official US bank 0749 = 467 entries, max 5 lines, max 120 px per line (font 0 and 1 identical), no {SCROLL}. Hack zh 0738 also uses up to 5 lines."
     },
@@ -101,7 +102,8 @@
     },
     "ability_desc": {
       "font": 0,
-      "line_px": 136,
+      "line_px": 132,
+      "soft_line_px": 130,
       "lines": 2,
       "desc": "ability description (summary screen): measured on the official US bank 0722 = 124 entries, max 2 lines, max 136 px per line (font 0 and 1 identical), {NEWLINE} only. The hack's own custom descriptions in 0712 (#311-326) are also 2 lines of <= 10 hanzi."
     },
