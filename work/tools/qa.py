@@ -585,7 +585,7 @@ def _is_word(tok: str) -> bool:
     """A space-separated token of a raw line prints a word: a letter or digit, or a name/number placeholder.
     Punctuation alone ('...', '-') and nonprinting tags (prompt, colour, size) are not words."""
     t = NONPRINT_RE.sub("", tok)
-    return bool(re.search(r"[0-9A-Za-zÀ-ÿ]|\{VAR:", t))
+    return bool(re.search(r"[\w]|\{VAR:", t))
 
 
 def _views(en: str):
